@@ -6,5 +6,7 @@
 * [Command "net share"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22net-share%22)
 * [Command "net use"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22net-use%22)
 * [Command "net user"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22net-user%22)
+* [Command "net user"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22arp%22)
+
 
 
