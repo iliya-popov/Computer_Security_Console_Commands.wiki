@@ -15,6 +15,6 @@
 | [nslookup help](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup-help)    | Displays a short summary of subcommands.|
 | [nslookup ls](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup-ls)  | Lists information for a DNS domain.      |
 
-[learn more command](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
+[learn more parameters](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup)
 
 
