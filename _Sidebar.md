@@ -9,7 +9,7 @@
 * [Command "arp"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22arp%22)
 * [Command "route"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22route%22)
 * [Command "netstat"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22netstat%22)
-
+* [Command "hostname"](https://github.com/iliya-popov/Computer_Security_Console_Commands/wiki/Command-%22hostname%22)
 
 
 
