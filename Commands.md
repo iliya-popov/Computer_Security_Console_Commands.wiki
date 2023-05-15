@@ -1,4 +1,4 @@
-# Security testing MS Windows commands wiki!
+# Security testing MS Windows commands!
 |  №   | Command| Example|
 |------| ------ | ------ |
 |   1   | nslookup| `nslookup Server nameserver.google.com Set type=any ls -d anydomain.com`[] |
